@@ -1,0 +1,35 @@
+---
+layout: gsocprojectidea
+title: "Jenkins Plugin Modernizer Dashboard"
+goal: "Create a dashboard to analyze and modernize Jenkins plugins."
+category: Plugins
+year: 2026
+status: draft
+
+skills:
+- JavaScript
+- React
+- Jenkins
+- CI/CD
+
+links:
+  draft: https://github.com/soujanyabhirade/jenkins-plugin-modernizer-dashboard.
+---
+
+== Background
+
+Many Jenkins plugins require modernization to stay compatible with newer Jenkins versions.
+
+This project proposes a dashboard that analyzes Jenkins plugins and highlights modernization issues.
+
+== Deliverables
+
+- Plugin analysis dashboard
+- Dependency analysis
+- Modernization recommendations
+- Visualization tools
+
+== Benefits
+
+- Helps Jenkins maintainers identify outdated plugins
+- Improves the Jenkins plugin ecosystem
